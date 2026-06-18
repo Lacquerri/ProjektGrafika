@@ -1,0 +1,19 @@
+﻿  main.cpp
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(54,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(186,19): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,45): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,50): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,58): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,62): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,68): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,74): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,80): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(374,84): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,58): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,70): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,74): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,80): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,86): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,92): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\main.cpp(382,96): warning C4305: 'initializing': truncation from 'double' to 'float'
+  ProjektGrafikaSkrzyzowanie.vcxproj -> C:\Users\i9\Desktop\ProjektGrafikaSkrzyzowanie\x64\Debug\ProjektGrafikaSkrzyzowanie.exe
